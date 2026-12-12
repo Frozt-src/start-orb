@@ -8,9 +8,9 @@ Turn the Windows 11 Start button into a dark glass orb, a curl of white smoke, o
 
 ## Try Start Orb
 
-Start Orb 1.1.0 targets Windows 11 x64 and was tested on build 26300. Follow the [Windhawk catalog submission](https://github.com/ramensoftware/windhawk-mods/pull/7858) for its review status.
+Start Orb 1.2.0 targets Windows 11 x64 and was tested on build 26300. Follow the [Windhawk catalog submission](https://github.com/ramensoftware/windhawk-mods/pull/7858) for its review status.
 
-To try the submitted version locally, open [the raw mod source](https://raw.githubusercontent.com/Frozt-src/start-orb/main/mod/start-orb.wh.cpp). In [Windhawk](https://windhawk.net/), create a new local mod, replace the template with the full source, and compile it. Once enabled, open the mod’s **Settings**, choose an **Orb** and a **Size**, and click **Save settings**. All 16 built-in orbs work offline.
+To try the submitted version locally, open [the raw mod source](https://raw.githubusercontent.com/Frozt-src/start-orb/main/mod/start-orb.wh.cpp). In [Windhawk](https://windhawk.net/), create a new local mod, replace the template with the full source, and compile it. Once enabled, open the mod’s **Settings**, choose an **Orb** and a **Size**, and click **Save settings**. Obsidian is built in. Each other orb downloads once from this repository the first time you pick it, then works offline.
 
 ## Use your own artwork
 
@@ -26,6 +26,6 @@ With PowerShell 7 and Windhawk installed in its default Windows location, run th
 pwsh -NoProfile -File tools/build.ps1 -ModId start-orb
 ```
 
-The build writes `build/start-orb.dll`. The [mod source](mod/start-orb.wh.cpp) already contains all 16 sheets, so a normal build only needs that file and Windhawk’s compiler.
+The build writes `build/start-orb.dll`. The [mod source](mod/start-orb.wh.cpp) contains the Obsidian sheet and downloads the others from this repository, so a normal build only needs that file and Windhawk’s compiler.
 
-To change a built-in orb, edit its PNG in [assets/orbs](assets/orbs/) and run `python tools/embed_orbs.py` before building. The [embedding script](tools/embed_orbs.py) lists each preset’s frame count and playback timing. The [Obsidian generator](tools/make_obsidian_orb.py) and [sprite-sheet converter](tools/make_transparent_orb.py) use Python, NumPy, and Pillow.
+To change a built-in orb, edit its PNG in [assets/orbs](assets/orbs/) and run `python tools/embed_orbs.py` before building. Every sheet except Obsidian is downloaded from the commit named by `kOrbDownloadFolder` in the source, so commit a changed sheet here and update that address too. The [loop tool](tools/loop_orb.py) cross-fades a sheet's end into its start so it repeats without a jump. The [embedding script](tools/embed_orbs.py) lists each preset’s frame count and playback timing. The [Obsidian generator](tools/make_obsidian_orb.py) and [sprite-sheet converter](tools/make_transparent_orb.py) use Python, NumPy, and Pillow.
