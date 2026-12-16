@@ -1,0 +1,10 @@
+name: Ask a question or suggest an idea
+description: How to do something with Start Orb, or an idea for a new orb or feature.
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or idea
+    validations:
+      required: true

@@ -18,6 +18,10 @@ Choose **Custom**, then enter a local path under **Customize → Picture**. A PN
 
 If you enter a web address, Explorer fetches the image when the mod reloads or Explorer starts. A failed fetch is retried at most once a minute.
 
+## Help and feedback
+
+Questions, problems or ideas? [Open an issue](https://github.com/Frozt-src/start-orb/issues/new/choose). Please mention your Windows version, the orb you picked, and any other taskbar mods you use.
+
 ## Build from source
 
 With PowerShell 7 and Windhawk installed in its default Windows location, run this command from the repository root.

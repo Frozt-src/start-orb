@@ -1,0 +1,46 @@
+name: Report a problem
+description: Something about Start Orb doesn't work or looks wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report this. A few details help find the cause quickly.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead? A screenshot or short video helps.
+    validations:
+      required: true
+  - type: input
+    id: orb
+    attributes:
+      label: Which orb?
+      description: The orb picked in the mod's settings, or "Custom" with the kind of picture you used.
+      placeholder: Obsidian
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win+R, type winver, and copy the version and build line.
+      placeholder: Version 24H2 (OS Build 26100.2605)
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Start Orb version
+      description: Shown on the mod's page in Windhawk.
+      placeholder: 1.2.0
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other taskbar mods
+      description: Other Windhawk mods that change the taskbar, such as Windows 11 Taskbar Styler and its theme.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      description: If you can make it happen again, how?
