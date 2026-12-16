@@ -4,7 +4,7 @@ Turn the Windows 11 Start button into a dark glass orb, a curl of white smoke, o
 
 [![Five Start Orb presets on the Windows 11 taskbar, followed by Obsidian responding to the pointer](docs/start-orb-preview.gif)](https://raw.githubusercontent.com/Frozt-src/start-orb/main/docs/start-orb-preview.mp4)
 
-[Watch all 16 orbs in the 1080p film (47 seconds, MP4)](https://raw.githubusercontent.com/Frozt-src/start-orb/main/docs/start-orb-preview.mp4)
+
 
 ## Try Start Orb
 
