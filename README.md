@@ -8,9 +8,11 @@ Turn the Windows 11 Start button into a dark glass orb, a curl of white smoke, o
 
 ## Try Start Orb
 
-Start Orb 1.2.0 targets Windows 11 x64 and was tested on build 26300. Follow the [Windhawk catalog submission](https://github.com/ramensoftware/windhawk-mods/pull/7858) for its review status.
+Start Orb 1.3.0 targets Windows 11 x64 and was tested on build 26300. Follow the [Windhawk catalog submission](https://github.com/ramensoftware/windhawk-mods/pull/7858) for its review status.
 
 To try the submitted version locally, open [the raw mod source](https://raw.githubusercontent.com/Frozt-src/start-orb/main/mod/start-orb.wh.cpp). In [Windhawk](https://windhawk.net/), create a new local mod, replace the template with the full source, and compile it. Once enabled, open the mod’s **Settings**, choose an **Orb** and a **Size**, and click **Save settings**. Obsidian is built in. Each other orb downloads once from this repository the first time you pick it, then works offline.
+
+After 30 seconds without the pointer on Start, the orb slows to half speed, and pointing at Start brings it back. **Slow down after** and **Slowed-down speed** in the settings change both; a speed of 0 stops the orb until you point at Start again.
 
 ## Use your own artwork
 

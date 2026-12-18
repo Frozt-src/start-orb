@@ -2,6 +2,11 @@
 
 Start Orb is waiting for review in the Windhawk mod catalog. The dates are when each version was submitted.
 
+## 1.3.0 (December 17, 2026)
+
+- The orb calms down when you leave it alone. After 30 seconds without the pointer on Start it slows to half speed; point at Start and it is back at full speed.
+- Two new settings control this: "Slow down after (seconds)", where 0 keeps the orb at full speed all the time, and "Slowed-down speed (%)", where 0 stops the orb until you point at Start again.
+
 ## 1.2.0 (December 15, 2026)
 
 - The mod is much smaller (about 0.9 MB instead of 21 MB). Obsidian is still built in; each other orb downloads once from this repository the first time you pick it, then works offline. Until it arrives, the orb you had stays.
